@@ -85,6 +85,36 @@
       "msg": "測試：每日限定累計設成 29 天，再過一關（今天或補玩）就拿到 30 天：8000 金幣＋小企金牌咖啡師",
       "dailySet": 29,
       "dailyMonth": true
+    },
+    {
+      "code": "PHONOTEST",
+      "msg": "測試：「復古留聲機」已送到！到首頁展示架點空格擺上去，點一下會播台詞",
+      "deco": "phono",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "MICTEST",
+      "msg": "測試：「復古麥克風」已送到！到首頁展示架擺上去，點一下會唱一句台詞",
+      "deco": "mic",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "RECORDTEST",
+      "msg": "測試：「金色唱片」已送到！到首頁展示架擺上去，點一下可以換背景音樂",
+      "deco": "record",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
     }
   ],
   "mail": [
