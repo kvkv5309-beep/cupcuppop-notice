@@ -125,6 +125,17 @@
         "android"
       ],
       "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "SONGTEST",
+      "msg": "測試：音音的 5 首曲子都送到了！擺上金色唱片就能換背景音樂",
+      "songs": true,
+      "deco": "record",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
     }
   ],
   "mail": [
