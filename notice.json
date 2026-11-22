@@ -136,6 +136,43 @@
         "android"
       ],
       "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "TKHALF",
+      "msg": "測試：外帶星設成 81 顆（後面的天塞滿），再去第 12 天拿 2 顆以上就到一半：外帶小招牌",
+      "tkSet": 81,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "TKFULL",
+      "msg": "測試：外帶星設成 162 顆、送外帶小招牌，第 12 天拿滿 3 顆就全部收集：外帶小摩托車",
+      "tkSet": 162,
+      "decos": [
+        "tk_sign"
+      ],
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "code": "PATDECO",
+      "msg": "測試：耐心裝飾三件（復古收音機、試吃餅乾罐、懶骨頭沙發）都送到店裡了！客人耐心 +19%",
+      "decos": [
+        "pat_radio",
+        "pat_cookie",
+        "pat_sofa"
+      ],
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "until": "2026-12-31T00:00:00+08:00"
     }
   ],
   "mail": [
