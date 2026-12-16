@@ -207,6 +207,22 @@
   ],
   "mail": [
     {
+      "id": "2026-12-16-ad-sorry",
+      "title": "廣告變少的小補償",
+      "text": "最近影片較少，不是你的網路問題，抱歉！",
+      "coins": 3000,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "date": "2026-12-16T23:30:00+08:00",
+      "until": "2027-01-15T23:59:59+08:00",
+      "en": {
+        "title": "Sorry about the missing ads",
+        "text": "Fewer videos lately. It's not your connection!"
+      }
+    },
+    {
       "id": "2026-12-14-launch-prereg",
       "title": "開幕快樂！預約獎勵",
       "text": "杯杯啵啵正式開店囉！謝謝大家一起預約 🎉\n開幕禮物送給你：\n・限定飲品「啵啵開幕特調」\n・喜鵲信差「喜喜」提早來店裡＋預約限定明信片",
@@ -234,6 +250,21 @@
     }
   ],
   "news": [
+    {
+      "id": "2026-12-16-ad-fewer",
+      "title": "最近看不到影片廣告？",
+      "text": "最近廣告的數量比較少，有時候按了「看廣告」會沒有影片，或顯示「廣告載入失敗」。\n這不是你的網路或手機有問題，可以晚一點再試試。\n\n不好意思造成不便，我們準備了 3,000 金幣補償，請到首頁的「信箱」領取\n（2027/1/15 前領取）",
+      "date": "2026-12-16T23:30:00+08:00",
+      "until": "2027-01-15T23:59:59+08:00",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "en": {
+        "title": "Can't watch video ads lately?",
+        "text": "There are fewer video ads than usual right now, so sometimes no video is available or you may see \"The ad couldn't load\".\nIt's not a problem with your connection or your phone. Please try again a little later.\n\nSorry for the trouble! We've put 3,000 coins in your Mailbox on the home screen 🎁\n(Claim by January 15, 2027)"
+      }
+    },
     {
       "id": "2026-11-21-sound-fix",
       "title": "音樂爆音修好囉！",
