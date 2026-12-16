@@ -251,6 +251,21 @@
   ],
   "news": [
     {
+      "id": "2026-12-17-save-code",
+      "title": "換手機搬進度，請用備忘錄傳",
+      "text": "存檔碼很長，用 LINE 或 Messenger 傳會被切掉，還原時就會顯示「存檔碼不正確」。\n請先貼到備忘錄，再同步或傳到另一台，整串複製後按「還原存檔」。",
+      "date": "2026-12-17T00:00:00+08:00",
+      "until": "2027-01-31T23:59:59+08:00",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "en": {
+        "title": "Moving to a new phone? Use Notes",
+        "text": "Save codes are long. Chat apps like LINE or Messenger may cut them off, and then the code won't work.\nPaste the code into a notes app, sync or send it to your other device, copy the whole code and tap \"Restore Save\"."
+      }
+    },
+    {
       "id": "2026-12-16-ad-fewer",
       "title": "最近看不到影片廣告？",
       "text": "最近廣告的數量比較少，有時候按了「看廣告」會沒有影片，或顯示「廣告載入失敗」。\n這不是你的網路或手機有問題，可以晚一點再試試。\n\n不好意思造成不便，我們準備了 3,000 金幣補償，請到首頁的「信箱」領取\n（2027/1/15 前領取）",
