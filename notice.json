@@ -276,8 +276,8 @@
   "news": [
     {
       "id": "2026-12-17-save-code",
-      "title": "換手機搬進度，請用備忘錄傳",
-      "text": "存檔碼很長，用 LINE 或 Messenger 傳會被切掉，還原時就會顯示「存檔碼不正確」。\n請先貼到備忘錄，再同步或傳到另一台，整串複製後按「還原存檔」。",
+      "title": "換手機搬進度，請先更新遊戲",
+      "text": "兩台手機都先更新到最新版，存檔碼變短很多。\n傳到另一台後整串複製，按「還原存檔」。如果顯示不完整，請改用備忘錄傳。",
       "date": "2026-12-17T00:00:00+08:00",
       "until": "2027-01-31T23:59:59+08:00",
       "platforms": [
@@ -285,8 +285,8 @@
         "android"
       ],
       "en": {
-        "title": "Moving to a new phone? Use Notes",
-        "text": "Save codes are long. Chat apps like LINE or Messenger may cut them off, and then the code won't work.\nPaste the code into a notes app, sync or send it to your other device, copy the whole code and tap \"Restore Save\"."
+        "title": "Moving to a new phone? Update first",
+        "text": "Update the game on both devices first. Save codes are much shorter now.\nSend the code to your other device, copy all of it and tap \"Restore Save\". If it says the code is incomplete, send it with a notes app instead."
       }
     },
     {
