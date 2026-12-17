@@ -223,6 +223,22 @@
       }
     },
     {
+      "id": "2026-12-16-top7",
+      "title": "第 7 名衝到第 3 名！",
+      "text": "謝謝大家！更新到最新版可領公仔",
+      "deco": "shiba_fig7",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "date": "2026-12-16T00:00:00+08:00",
+      "until": "2027-01-31T23:59:59+08:00",
+      "en": {
+        "title": "We went from #7 to #3!",
+        "text": "Thanks! Update to get a figurine"
+      }
+    },
+    {
       "id": "2026-12-14-launch-prereg",
       "title": "開幕快樂！預約獎勵",
       "text": "杯杯啵啵正式開店囉！謝謝大家一起預約 🎉\n開幕禮物送給你：\n・限定飲品「啵啵開幕特調」\n・喜鵲信差「喜喜」提早來店裡＋預約限定明信片",
@@ -233,7 +249,11 @@
         "android"
       ],
       "date": "2026-12-14T00:00:00+08:00",
-      "until": "2027-03-31T23:59:59+08:00"
+      "until": "2027-03-31T23:59:59+08:00",
+      "en": {
+        "title": "Grand Opening Gifts!",
+        "text": "Cup Cup Pop is open! Thank you for pre-registering 🎉\nHere are your opening gifts:\n・Limited drink: Grand Opening Special\n・The magpie messenger visits early, with a limited postcard"
+      }
     },
     {
       "id": "2026-12-24-xmas-beta",
@@ -246,7 +266,11 @@
         "android"
       ],
       "date": "2026-12-05T00:00:00+08:00",
-      "until": "2027-01-31T00:00:00+08:00"
+      "until": "2027-01-31T00:00:00+08:00",
+      "en": {
+        "title": "A Christmas gift for beta staff",
+        "text": "Merry Christmas, and thank you for helping in the beta 🎄\nPick Shiba or Matcha and give them a Christmas outfit (tips +10% when worn)."
+      }
     }
   ],
   "news": [
