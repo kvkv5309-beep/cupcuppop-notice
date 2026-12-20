@@ -1,5 +1,14 @@
 {
-  "notice": null,
+  "notice": {
+    "id": "update-1220",
+    "title": "請更新到最新版",
+    "text": "如果遊戲常常卡住、閃退，\n請到 App Store／Google Play 更新到最新版！\n新版修好了重開卡住、閃退和爆音。\n（已經更新過的店長可以忽略這則）",
+    "until": "2027-01-05T00:00:00+08:00",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
   "minVersion": {
     "ios": "1.0.0",
     "android": "1.0.0"
