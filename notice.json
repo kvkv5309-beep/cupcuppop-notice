@@ -216,6 +216,22 @@
   ],
   "mail": [
     {
+      "id": "2026-12-22-dl3000",
+      "title": "下載滿 3,000 紀念禮物！",
+      "text": "謝謝每一位店長！更新到最新版可領公仔",
+      "deco": "cat_fig3000",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "date": "2026-12-22T00:00:00+08:00",
+      "until": "2027-01-31T23:59:59+08:00",
+      "en": {
+        "title": "3,000 Downloads Gift!",
+        "text": "Thank you, every shop owner! Update to get a figurine"
+      }
+    },
+    {
       "id": "2026-12-16-ad-sorry",
       "title": "廣告變少的小補償",
       "text": "最近影片較少，不是你的網路問題，抱歉！",
