@@ -10,10 +10,10 @@
     ]
   },
   "minVersion": {
-    "ios": "1.0.0",
-    "android": "1.0.0"
+    "ios": "1.1.6",
+    "android": "1.1.6"
   },
-  "updateText": "",
+  "updateText": "新版本來了！\n可以看廣告請沒喝到的客人回來再做一次，\n也改善了卡頓，有幾天變簡單了。\n請到商店更新到最新版喔！",
   "codes": [
     {
       "code": "PRETEST1121",
@@ -351,5 +351,6 @@
         "android"
       ]
     }
-  ]
+  ],
+  "updateTextEn": "A new version is here!\nWatch an ad to invite back customers who left,\nless lag, and some days are easier.\nPlease update from the store!"
 }
