@@ -10,10 +10,10 @@
     ]
   },
   "minVersion": {
-    "ios": "1.1.8",
-    "android": "1.1.9"
+    "ios": "1.2.0",
+    "android": "1.2.0"
   },
-  "updateText": "新版本來了！\n遊戲更穩定，減少閃退和卡住，\n營業中叫貨也能買招待小餅乾。\n請到商店更新到最新版喔！",
+  "updateText": "夜市開張囉！\n切水果、打果汁，新分店等你來玩，\n還有新關卡，後面的天數也更輕鬆。\n請到商店更新到最新版喔！",
   "codes": [
     {
       "code": "PRETEST1121",
@@ -352,5 +352,5 @@
       ]
     }
   ],
-  "updateTextEn": "A new version is here!\nMore stable, with fewer crashes and freezes.\nYou can now restock treat cookies mid-shift.\nPlease update from the store!"
+  "updateTextEn": "The night market is open!\nSlice fruit and blend juice at our new branch.\nPlus new days, and later days are easier.\nPlease update from the store!"
 }
