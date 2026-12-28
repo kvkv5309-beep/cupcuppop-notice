@@ -10,10 +10,10 @@
     ]
   },
   "minVersion": {
-    "ios": "1.2.0",
-    "android": "1.2.0"
+    "ios": "1.2.1",
+    "android": "1.2.1"
   },
-  "updateText": "夜市開張囉！\n切水果、打果汁，新分店等你來玩，\n還有新關卡，後面的天數也更輕鬆。\n請到商店更新到最新版喔！",
+  "updateText": "夜市卡住的問題修好了！\n客人付完錢不會再停住，\n每一晚都能順利打烊。\n請到商店更新到最新版喔！",
   "codes": [
     {
       "code": "PRETEST1121",
@@ -352,5 +352,5 @@
       ]
     }
   ],
-  "updateTextEn": "The night market is open!\nSlice fruit and blend juice at our new branch.\nPlus new days, and later days are easier.\nPlease update from the store!"
+  "updateTextEn": "The night market freeze is fixed!\nCustomers no longer get stuck after paying,\nso every night can end properly.\nPlease update from the store!"
 }
