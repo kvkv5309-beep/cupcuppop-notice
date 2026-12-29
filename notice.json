@@ -13,7 +13,7 @@
     "ios": "1.2.1",
     "android": "1.2.1"
   },
-  "updateText": "夜市卡住的問題修好了！\n客人付完錢不會再停住，\n每一晚都能順利打烊。\n請到商店更新到最新版喔！",
+  "updateText": "夜市卡住的問題修好了！\niPhone 如果按「前往更新」沒反應，\n請自己打開 App Store，\n搜尋「杯杯啵啵」就能更新喔！",
   "codes": [
     {
       "code": "PRETEST1121",
@@ -352,5 +352,5 @@
       ]
     }
   ],
-  "updateTextEn": "The night market freeze is fixed!\nCustomers no longer get stuck after paying,\nso every night can end properly.\nPlease update from the store!"
+  "updateTextEn": "The night market freeze is fixed!\nOn iPhone, if Update does nothing,\nplease open the App Store yourself\nand search for Cup Cup Pop to update."
 }
