@@ -229,7 +229,6 @@
         "redbean"
       ],
       "cap": "plain",
-      "wall": "brown",
       "en": {
         "name": "Boba Cream",
         "line": "Boba tea with cream!"
@@ -245,7 +244,6 @@
         "berry"
       ],
       "top": [],
-      "cap": "plain",
       "wall": "straw",
       "en": {
         "name": "Berry Milk",
