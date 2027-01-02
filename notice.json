@@ -10,10 +10,10 @@
     ]
   },
   "minVersion": {
-    "ios": "1.2.4",
-    "android": "1.2.4"
+    "ios": "1.2.5",
+    "android": "1.2.5"
   },
-  "updateText": "新版本來囉！\n夜市多了「簡單玩法」，首頁也更好找。\niPhone 如果按「前往更新」沒反應，\n請自己打開 App Store，\n搜尋「杯杯啵啵」就能更新喔！",
+  "updateText": "新版本來囉！\n客人還沒到的空檔也能先做飲料，\n「換杯」按鈕可以選放左邊或右邊。\n更新後到信箱領咩咩新年公仔！\niPhone 如果按「前往更新」沒反應，\n請自己打開 App Store，\n搜尋「杯杯啵啵」就能更新喔！",
   "codes": [
     {
       "code": "PRETEST1121",
@@ -310,6 +310,38 @@
   ],
   "mail": [
     {
+      "id": "2027-01-newyear-fig",
+      "title": "新年公仔來囉！",
+      "text": "羊年請咩咩陪你顧店！更新到最新版可領",
+      "deco": "sheep_fig2027",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "date": "2027-01-02T00:00:00+08:00",
+      "until": "2027-01-31T23:59:59+08:00",
+      "en": {
+        "title": "Your New Year figurine!",
+        "text": "Mellow is here! Update to claim"
+      }
+    },
+    {
+      "id": "2027-01-newyear-coins",
+      "title": "2027 新年快樂，店長！",
+      "text": "謝謝你陪小店跨年，今年也一起慢慢開店吧",
+      "coins": 2027,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "date": "2027-01-02T00:00:00+08:00",
+      "until": "2027-01-31T23:59:59+08:00",
+      "en": {
+        "title": "Happy New Year 2027!",
+        "text": "Thank you! Here's to a cozy new year."
+      }
+    },
+    {
       "id": "2026-12-22-dl3000",
       "title": "下載滿 3,000 紀念禮物！",
       "text": "謝謝每一位店長！更新到最新版可領公仔",
@@ -446,5 +478,5 @@
       ]
     }
   ],
-  "updateTextEn": "A new version is here!\nThe Night Market now has Easy Play,\nand Home is easier to use.\nOn iPhone, if Update does nothing,\nplease open the App Store yourself\nand search for Cup Cup Pop to update."
+  "updateTextEn": "A new version is here!\nMake drinks between customers,\nand put the cup button on either side.\nUpdate to claim your New Year figurine!\nOn iPhone, if Update does nothing,\nplease open the App Store yourself\nand search for Cup Cup Pop to update."
 }
